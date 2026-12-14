@@ -6,6 +6,8 @@
 
 ![Missing links map](07_findings/charts/01_missing_links_map.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Key findings (timetable snapshot, around 2016)
 | # | Finding |
 |---|---------|
