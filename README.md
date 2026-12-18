@@ -1,6 +1,6 @@
 # Missing Links — Indian Railways Network Speed & Service Gap Study
 
-**Where does India most need faster direct trains?** An end-to-end analysis of the Indian Railways timetable using Python, SQL, Excel, Power BI and Tableau.
+**Where does India most need faster direct trains?** An end-to-end analysis of the Indian Railways timetable using Python, SQL and Excel (Power BI and Tableau dashboards are still in progress).
 
 **[Open the interactive explorer](https://salil360-cyber.github.io/missing-links-indian-railways/)**: pick any city to see its fast, slow and missing connections, and re-weight the opportunity score.
 
